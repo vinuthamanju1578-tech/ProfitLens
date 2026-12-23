@@ -1,0 +1,8 @@
+{
+  "name": "ProfitLens",
+  "description": "An AI-powered dashboard that identifies financial leaks and provides actionable insights to boost small business profitability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
